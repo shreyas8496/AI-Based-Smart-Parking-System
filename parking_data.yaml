@@ -1,0 +1,9 @@
+# Dataset paths
+path: C:/ParkingDetection/yolo_dataset
+train: train/images
+val: val/images
+test: test/images
+
+# Classes
+nc: 2  # number of classes
+names: ['free', 'busy']  # class names
